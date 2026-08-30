@@ -1,0 +1,4 @@
+*.pem
+mcp-key-hex.txt
+mcp-publisher
+mcp-publisher.exe
